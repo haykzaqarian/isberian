@@ -1,0 +1,16 @@
+{
+  "name": "isberian",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w frontend",
+    "dev:backend": "npm run start:dev -w rug-visualizer-backend",
+    "build": "npm run build -w frontend",
+    "build:backend": "npm run build -w rug-visualizer-backend",
+    "start": "npm run start -w frontend",
+    "start:backend": "npm run start:prod -w rug-visualizer-backend"
+  }
+}
